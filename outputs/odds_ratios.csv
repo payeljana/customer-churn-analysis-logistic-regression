@@ -1,0 +1,21 @@
+feature,coefficient,odds_ratio
+internet_service_Fiber optic,0.7816,2.185
+payment_method_Electronic check,0.6635,1.9416
+support_tickets_90d,0.5024,1.6526
+monthly_charges,0.3378,1.4019
+paperless_billing_Yes,0.3344,1.3971
+payment_method_Credit card (automatic),0.28,1.3231
+total_charges,0.2488,1.2825
+dependents_Yes,0.1604,1.1739
+senior_citizen,0.1402,1.1505
+gender_Male,0.1031,1.1086
+partner_Yes,-0.0397,0.961
+tech_support_No internet service,-0.0466,0.9545
+internet_service_No,-0.0466,0.9545
+online_security_No internet service,-0.0466,0.9545
+payment_method_Mailed check,-0.3138,0.7307
+online_security_Yes,-0.3146,0.7301
+tech_support_Yes,-0.5309,0.5881
+tenure_months,-0.7645,0.4656
+contract_type_One year,-1.4375,0.2375
+contract_type_Two year,-2.1042,0.1219
